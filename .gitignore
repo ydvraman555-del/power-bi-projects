@@ -1,0 +1,32 @@
+# Secret files - NEVER push these
+config/config.py
+config/bigquery_key.json
+
+# Data files
+*.db
+*.sqlite
+*.csv
+
+# Logs
+logs/*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+venv/
+.venv/
+env/
+.env
+
+# Power BI
+powerbi/*.pbix
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
