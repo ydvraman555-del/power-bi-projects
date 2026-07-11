@@ -21,7 +21,7 @@ env/
 .env
 
 # Power BI
-powerbi/*.pbix
+# powerbi/*.pbix
 
 # OS files
 .DS_Store
